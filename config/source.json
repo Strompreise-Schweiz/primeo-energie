@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/source-config/v1.schema.json",
+  "slug": "primeo-energie",
+  "name": "Primeo Energie Suisse SA",
+  "country": "CH",
+  "website": "https://www.primeo-energie.ch",
+  "vse_id": "CH10083012345",
+  "elcom_id": 70,
+  "tariffs": [
+    {
+      "name": "tariffs-2026-2027",
+      "url": "https://www.primeo-energie.ch/magnolia/dam/jcr:e7ad04b2-3895-48cd-a725-d78d3b0650d5/Primeo_Energie.json"
+    }
+  ],
+  "prices": [
+    {
+      "id": "dynamic",
+      "name": "Primeo Dynamisch",
+      "url": "https://tarife.primeo-energie.ch/api/v1/tariffs",
+      "note": "One response holds grid, electricity and integrated. The API calls the tariff NetzDynamisch."
+    }
+  ]
+}

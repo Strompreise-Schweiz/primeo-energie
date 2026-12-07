@@ -1,0 +1,206 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Primeo Energie Suisse SA",
+  "slug": "primeo-energie",
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.primeo-energie.ch/magnolia/dam/jcr:e7ad04b2-3895-48cd-a725-d78d3b0650d5/Primeo_Energie.json",
+        "sha256": "a2f44ef2c5ee2b9a9a8fa497bd6b02fbff5ef357c2c4b082d3246343169fe6e7",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 133,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 91
+              },
+              {
+                "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 26
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 5
+              },
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": [
+      {
+        "id": "dynamic",
+        "url": "https://tarife.primeo-energie.ch/api/v1/tariffs",
+        "enabled": true,
+        "days": 4,
+        "first": "2026-12-04",
+        "last": "2026-12-07"
+      }
+    ]
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 65
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "grid-primeo-netzdynamisch-ne7",
+          "message": "no entry in prices of config/source.json has the url URL wird auf der Webseite von Primeo Energie bekannt gegeben."
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-primeo-netzdynamisch-ne7",
+          "tariffName": "Primeo NetzDynamisch",
+          "tariffType": "grid",
+          "customerType": "Basis",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/dynamic/url: must match format \"uri\", is \"URL wird auf der Webseite von Primeo Energie bekannt gegeben.\""
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 54,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 49
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 65
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 58,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 48
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [
+    {
+      "id": "dynamic",
+      "tariffs": [
+        "2027/grid-primeo-dynamisch-ne7",
+        "2027/electricity-primeo-dynamisch-ne7"
+      ],
+      "days": 4,
+      "incomplete": [],
+      "withoutTariff": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,30 @@
+name: Deploy site
+
+# Project site under the own domain of the hub repo, at /<repo>/. Commits by GitHub
+# Actions do not start push workflows, so the site is also rebuilt after each data run.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+  workflow_run:
+    workflows: ["Update prices", "Update tariffs"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # The template itself holds a fictional utility and is not published. Repos created
+    # from it have another name, so this condition is true there.
+    if: github.repository != 'Strompreise-Schweiz/utility-template'
+    uses: Strompreise-Schweiz/tariff-core/.github/workflows/reusable-pages.yml@main
