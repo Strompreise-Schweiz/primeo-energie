@@ -3,11 +3,11 @@
   "dsoName": "Primeo Energie",
   "dsoNumber": 10083012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -5250,5 +5250,50 @@
       "id": "electricity-primeo-dynamisch-ne7"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Primeo Standard + Primeo Standard",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-primeo-standard-ne7-42eb6b",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-primeo-standard-ne7-42eb6b",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-primeo-standard-ne7-42eb6b",
+            "metering-primeo-standard-ne7-54907b",
+            "metering-primeo-standard-ne7-04575d",
+            "metering-primeo-dynamisch-ne7",
+            "metering-primeo-aktiv-ne7",
+            "metering-primeo-standard-ne7-552e03",
+            "metering-primeo-standard-ne7-617484",
+            "metering-primeo-standard-ne7-9ecedb",
+            "metering-primeo-standard-ne7-0b5393",
+            "metering-primeo-standard-ne7-acfb68"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-primeo-standard-ne7-c42c14",
+          "regional-fees-primeo-standard-ne7-eaae77",
+          "regional-fees-primeo-standard-ne7-218870",
+          "regional-fees-primeo-dynamisch-ne7",
+          "regional-fees-primeo-aktiv-ne7",
+          "regional-fees-primeo-standard-ne7-60542d",
+          "regional-fees-primeo-standard-ne7-8f5249",
+          "regional-fees-primeo-standard-ne7-dddcbd",
+          "regional-fees-primeo-standard-ne7-305c5f",
+          "regional-fees-primeo-standard-ne7-673aa4"
+        ]
+      }
+    }
+  ]
 }

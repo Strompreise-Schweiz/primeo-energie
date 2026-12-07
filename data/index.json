@@ -9,7 +9,19 @@
   "repository": "https://github.com/Strompreise-Schweiz/primeo-energie",
   "site": "https://data.strompreise-schweiz.ch/primeo-energie/",
   "checks": "https://data.strompreise-schweiz.ch/primeo-energie/checks.json",
-  "products": [],
+  "products": [
+    {
+      "id": "standard",
+      "name": "Primeo Standard + Primeo Standard",
+      "default": [
+        2027
+      ],
+      "years": {
+        "2027": "https://data.strompreise-schweiz.ch/primeo-energie/products/standard/2027.json"
+      },
+      "days": null
+    }
+  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current.json",
     "years": {
