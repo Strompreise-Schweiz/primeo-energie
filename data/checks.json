@@ -69,9 +69,9 @@
         "id": "dynamic",
         "url": "https://tarife.primeo-energie.ch/api/v1/tariffs",
         "enabled": true,
-        "days": 4,
+        "days": 5,
         "first": "2026-12-04",
-        "last": "2026-12-07"
+        "last": "2026-12-08"
       }
     ]
   },
@@ -213,13 +213,14 @@
         "2027/grid-primeo-dynamisch-ne7",
         "2027/electricity-primeo-dynamisch-ne7"
       ],
-      "days": 4,
+      "days": 5,
       "incomplete": [],
       "withoutTariff": [
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     }
   ],
