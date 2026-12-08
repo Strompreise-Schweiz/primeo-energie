@@ -282,7 +282,6 @@
       "days": 0,
       "incomplete": [],
       "notes": [
-        "BL: 8 tariffs named Primeo Standard (regional-fees-primeo-standard-ne7-218870, regional-fees-primeo-standard-ne7-305c5f, regional-fees-primeo-standard-ne7-60542d, regional-fees-primeo-standard-ne7-673aa4, regional-fees-primeo-standard-ne7-8f5249, regional-fees-primeo-standard-ne7-c42c14, regional-fees-primeo-standard-ne7-dddcbd, regional-fees-primeo-standard-ne7-eaae77), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
       ]
     }
