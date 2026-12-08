@@ -221,6 +221,22 @@
       ],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-primeo-standard-ne7-42eb6b",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-primeo-standard-ne7-42eb6b",
+          "from": "utility"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-primeo-standard-ne7-c42c14"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -267,22 +283,6 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08"
-      ]
-    }
-  ],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
       ]
     }
   ]
