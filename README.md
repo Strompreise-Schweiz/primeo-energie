@@ -18,7 +18,7 @@ corrections and data. Prices exclude VAT.
 | Day prices of a dynamic tariff, today and tomorrow | `https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/<tariff>.json` |
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/primeo-energie/tariffs/<year>/<tariff>/<date>.json` |
 
-Products, which show what a customer pays in total, are not curated yet.
+`basicSupply` in the yearly file names the tariffs of a household in the basic supply. Nothing is summed.
 
 ## Where what is
 
