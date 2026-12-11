@@ -17,5 +17,25 @@
     },
     "days": []
   },
-  "publications": []
+  "publications": [
+    {
+      "source": "dynamic",
+      "name": "Primeo Dynamisch",
+      "tariffs": [
+        "grid-primeo-dynamisch-ne7",
+        "electricity-primeo-dynamisch-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 385,
+      "latest_lead_minutes": 385,
+      "last": {
+        "date": "2026-12-12",
+        "published_at": "2026-12-11T17:35:05+01:00",
+        "basis": "utility",
+        "lead_minutes": 385
+      },
+      "log": "https://data.strompreise-schweiz.ch/primeo-energie/sources/days/dynamic/publications.json"
+    }
+  ]
 }
