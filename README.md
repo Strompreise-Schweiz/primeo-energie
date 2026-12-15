@@ -18,14 +18,14 @@ corrections and data. Prices exclude VAT.
 | Day prices of a dynamic tariff, today and tomorrow | `https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/<tariff>.json` |
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/primeo-energie/tariffs/<year>/<tariff>/<date>.json` |
 
-`customerGroups` in the yearly file says which tariffs belong together: `standard` is the basic supply of a household. Nothing is summed.
+`products` in the yearly file says which tariffs belong together: `standard` is the basic supply of a household. Nothing is summed.
 
 ## Where what is
 
 | Folder | Holds | Changed by |
 |---|---|---|
 | [`config/source.json`](config/source.json) | where the data comes from | a person |
-| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
+| `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of the utility, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
