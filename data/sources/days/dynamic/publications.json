@@ -9,6 +9,7 @@
     {"date":"2026-12-16","retrieved_at":"2026-12-15T18:10:28+01:00","publication_timestamp":"2026-12-15T17:35:16+01:00","intervals":96,"priced":96,"complete":true},
     {"date":"2026-12-17","retrieved_at":"2026-12-16T18:10:19+01:00","publication_timestamp":"2026-12-16T17:35:08+01:00","intervals":96,"priced":96,"complete":true},
     {"date":"2026-12-18","retrieved_at":"2026-12-17T18:10:18+01:00","publication_timestamp":"2026-12-17T17:35:08+01:00","intervals":96,"priced":96,"complete":true},
-    {"date":"2026-12-19","retrieved_at":"2026-12-18T18:10:48+01:00","publication_timestamp":"2026-12-18T17:35:07+01:00","intervals":96,"priced":96,"complete":true}
+    {"date":"2026-12-19","retrieved_at":"2026-12-18T18:10:48+01:00","publication_timestamp":"2026-12-18T17:35:07+01:00","intervals":96,"priced":96,"complete":true},
+    {"date":"2026-12-20","retrieved_at":"2026-12-19T18:10:20+01:00","publication_timestamp":"2026-12-19T17:35:06+01:00","intervals":96,"priced":96,"complete":true}
   ]
 }

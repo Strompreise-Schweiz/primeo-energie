@@ -25,13 +25,13 @@
         "grid-primeo-dynamisch-ne7",
         "electricity-primeo-dynamisch-ne7"
       ],
-      "days": 8,
+      "days": 9,
       "window_days": 30,
       "usual_lead_minutes": 385,
       "latest_lead_minutes": 385,
       "last": {
-        "date": "2026-12-19",
-        "published_at": "2026-12-18T17:35:07+01:00",
+        "date": "2026-12-20",
+        "published_at": "2026-12-19T17:35:06+01:00",
         "basis": "utility",
         "lead_minutes": 385
       },
