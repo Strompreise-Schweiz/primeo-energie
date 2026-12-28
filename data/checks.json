@@ -73,12 +73,12 @@
         "id": "dynamic",
         "url": "https://tarife.primeo-energie.ch/api/v1/tariffs",
         "enabled": true,
-        "days": 25,
+        "days": 26,
         "first": "2026-12-04",
-        "last": "2026-12-28",
+        "last": "2026-12-29",
         "smartgridready": {
           "v1": {
-            "valid": 25,
+            "valid": 26,
             "invalid": 0,
             "latest": {
               "valid": true,
@@ -88,7 +88,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 25,
+            "invalid": 26,
             "latest": {
               "valid": false,
               "errors": 384,
@@ -268,7 +268,7 @@
         "2027/grid-primeo-dynamisch-ne7",
         "2027/electricity-primeo-dynamisch-ne7"
       ],
-      "days": 25,
+      "days": 26,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -296,7 +296,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ]
     }
   ]
