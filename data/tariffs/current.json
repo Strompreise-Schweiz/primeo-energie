@@ -10,7 +10,7 @@
       "version": "12.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
-    "year": 2026,
+    "year": 2027,
     "pricesExcludeVat": true,
     "source": [
       {
@@ -33,9 +33,10 @@
       "customerVoltageLevel": 7,
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
+      "standardBasegroup": true,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -68,7 +69,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.142,
+            "price": 0.1385,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -95,7 +96,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -122,7 +123,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -146,12 +147,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.115,
+          "price": 0.1125,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -161,9 +162,10 @@
       "customerVoltageLevel": 7,
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
+      "standardBasegroup": true,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -196,7 +198,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -223,7 +225,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -250,7 +252,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -274,7 +276,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -286,8 +288,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -303,8 +305,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Basis",
       "prices": {
@@ -319,7 +321,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -336,8 +338,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "E-Mobilität",
       "prices": {
@@ -370,7 +372,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.107,
+            "price": 0.1005,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -397,7 +399,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -424,7 +426,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -448,12 +450,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.077,
+          "price": 0.081,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -464,8 +466,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "E-Mobilität",
       "prices": {
@@ -498,7 +500,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -525,7 +527,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -552,7 +554,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -576,7 +578,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -588,8 +590,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "E-Mobilität",
       "prices": {
@@ -605,8 +607,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "E-Mobilität",
       "prices": {
@@ -617,7 +619,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -634,8 +636,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Unterbrechbare Anwendungen",
       "prices": {
@@ -668,7 +670,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.107,
+            "price": 0.0995,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -695,7 +697,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -722,7 +724,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -746,12 +748,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0535,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.077,
+          "price": 0.0805,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -762,8 +764,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Unterbrechbare Anwendungen",
       "prices": {
@@ -796,7 +798,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -823,7 +825,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -850,7 +852,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -874,7 +876,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -886,8 +888,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Unterbrechbare Anwendungen",
       "prices": {
@@ -903,8 +905,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Unterbrechbare Anwendungen",
       "prices": {
@@ -919,7 +921,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -933,135 +935,36 @@
     },
     {
       "customerVoltageLevel": 7,
-      "tariffName": "Primeo NetzDynamisch",
-      "tariffType": "electricity",
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "tariffName": "Primeo Dynamisch",
+      "tariffType": "grid",
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
         "base": {
-          "price": 0,
+          "price": 6,
           "priceUnit": "CHF/M"
         },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "06:00",
-            "to": "21:00",
-            "price": 0.144,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "21:00",
-            "to": "23:59",
-            "price": 0.13,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "00:00",
-            "to": "06:00",
-            "price": 0.13,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.13,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
+        "refundStorage": {
+          "price": 0.1125,
+          "priceUnit": "CHF/kWh"
+        },
+        "dynamic": {
+          "url": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/grid-primeo-dynamisch-ne7.json",
+          "sourceUrl": "https://tarife.primeo-energie.ch/api/v1/tariffs"
+        }
       },
-      "id": "electricity-primeo-netzdynamisch-ne7"
+      "id": "grid-primeo-dynamisch-ne7"
     },
     {
       "customerVoltageLevel": 7,
-      "tariffName": "Primeo NetzDynamisch",
+      "tariffName": "Primeo Dynamisch",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -1070,15 +973,15 @@
           "priceUnit": "CHF/M"
         }
       },
-      "id": "metering-primeo-netzdynamisch-ne7"
+      "id": "metering-primeo-dynamisch-ne7"
     },
     {
       "customerVoltageLevel": 7,
-      "tariffName": "Primeo NetzDynamisch",
+      "tariffName": "Primeo Dynamisch",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Basis",
       "prices": {
@@ -1093,7 +996,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -1103,15 +1006,15 @@
           }
         ]
       },
-      "id": "regional-fees-primeo-netzdynamisch-ne7"
+      "id": "regional-fees-primeo-dynamisch-ne7"
     },
     {
       "customerVoltageLevel": 7,
       "tariffName": "Primeo Aktiv",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -1146,7 +1049,7 @@
             ],
             "from": "06:00",
             "to": "12:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1175,7 +1078,7 @@
             ],
             "from": "17:00",
             "to": "23:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1204,7 +1107,7 @@
             ],
             "from": "23:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1233,7 +1136,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1262,7 +1165,7 @@
             ],
             "from": "12:00",
             "to": "17:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -1274,8 +1177,8 @@
       "tariffName": "Primeo Aktiv",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -1511,7 +1414,7 @@
           }
         ],
         "refundStorage": {
-          "price": 0.115,
+          "price": 0.1125,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -1522,8 +1425,8 @@
       "tariffName": "Primeo Aktiv",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -1539,8 +1442,8 @@
       "tariffName": "Primeo Aktiv",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Basis",
       "prices": {
@@ -1555,7 +1458,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -1572,8 +1475,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "KMU",
       "prices": {
@@ -1606,7 +1509,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.0665,
+            "price": 0.066,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1633,7 +1536,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0325,
+            "price": 0.044,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1660,7 +1563,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0325,
+            "price": 0.044,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1684,7 +1587,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0325,
+            "price": 0.044,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -1715,12 +1618,43 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 15.05,
+            "price": 10.25,
             "priceUnit": "CHF/kW/M"
           }
         ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.03,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
         "refundStorage": {
-          "price": 0.0475,
+          "price": 0.0535,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -1731,8 +1665,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "KMU",
       "prices": {
@@ -1765,7 +1699,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.13,
+            "price": 0.131,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1792,7 +1726,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1819,7 +1753,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1843,7 +1777,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -1855,8 +1789,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "KMU",
       "prices": {
@@ -1872,8 +1806,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "KMU",
       "prices": {
@@ -1888,7 +1822,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -1905,8 +1839,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie NS",
       "prices": {
@@ -1939,7 +1873,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.061,
+            "price": 0.057,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1966,7 +1900,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0305,
+            "price": 0.0385,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -1993,7 +1927,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0305,
+            "price": 0.0385,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2017,7 +1951,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0305,
+            "price": 0.0385,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -2048,12 +1982,43 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 15,
+            "price": 10.25,
             "priceUnit": "CHF/kW/M"
           }
         ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.03,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
         "refundStorage": {
-          "price": 0.044,
+          "price": 0.0465,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -2064,8 +2029,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie NS",
       "prices": {
@@ -2098,7 +2063,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.13,
+            "price": 0.131,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2125,7 +2090,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2152,7 +2117,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2176,7 +2141,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -2188,8 +2153,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie NS",
       "prices": {
@@ -2205,8 +2170,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Industrie NS",
       "prices": {
@@ -2221,7 +2186,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -2238,8 +2203,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie MS",
       "prices": {
@@ -2272,7 +2237,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.03,
+            "price": 0.02,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2299,7 +2264,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.015,
+            "price": 0.02,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2326,7 +2291,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.015,
+            "price": 0.02,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2350,7 +2315,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.015,
+            "price": 0.02,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -2381,12 +2346,43 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 7.55,
+            "price": 9,
             "priceUnit": "CHF/kW/M"
           }
         ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.03,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
         "refundStorage": {
-          "price": 0.0215,
+          "price": 0.02,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -2397,8 +2393,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie MS",
       "prices": {
@@ -2431,7 +2427,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.13,
+            "price": 0.131,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2458,7 +2454,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2485,7 +2481,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2509,7 +2505,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -2521,8 +2517,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie MS",
       "prices": {
@@ -2538,8 +2534,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Industrie MS",
       "prices": {
@@ -2554,7 +2550,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -2571,8 +2567,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Grossindustrie MS",
       "prices": {
@@ -2605,7 +2601,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.022,
+            "price": 0.0095,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2632,7 +2628,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.011,
+            "price": 0.0095,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2659,7 +2655,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.011,
+            "price": 0.0095,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2683,7 +2679,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.011,
+            "price": 0.0095,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -2714,12 +2710,43 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 6.4,
+            "price": 10,
             "priceUnit": "CHF/kW/M"
           }
         ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.03,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
         "refundStorage": {
-          "price": 0.016,
+          "price": 0.0095,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -2730,8 +2757,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Grossindustrie MS",
       "prices": {
@@ -2747,8 +2774,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Grossindustrie MS",
       "prices": {
@@ -2763,7 +2790,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -2780,13 +2807,13 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Grossindustrie HS",
       "prices": {
         "base": {
-          "price": 525,
+          "price": 2000,
           "priceUnit": "CHF/M"
         },
         "energy": [
@@ -2814,7 +2841,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.028,
+            "price": 0.016,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2841,7 +2868,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.014,
+            "price": 0.016,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2868,7 +2895,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.014,
+            "price": 0.016,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -2892,7 +2919,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.014,
+            "price": 0.016,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -2923,12 +2950,43 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 3.45,
+            "price": 4.5,
             "priceUnit": "CHF/kW/M"
           }
         ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.03,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
         "refundStorage": {
-          "price": 0,
+          "price": 0.016,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -2939,8 +2997,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Grossindustrie HS",
       "prices": {
@@ -2956,8 +3014,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Grossindustrie HS",
       "prices": {
@@ -2972,7 +3030,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -2989,8 +3047,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Öffentliche Beleuchtung",
       "prices": {
@@ -3023,7 +3081,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.132,
+            "price": 0.122,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3050,7 +3108,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1055,
+            "price": 0.096,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3077,7 +3135,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1055,
+            "price": 0.096,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3101,12 +3159,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1055,
+            "price": 0.096,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.117,
+          "price": 0.1075,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -3117,8 +3175,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Öffentliche Beleuchtung",
       "prices": {
@@ -3151,7 +3209,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.13,
+            "price": 0.131,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3178,7 +3236,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3205,7 +3263,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3229,7 +3287,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1175,
+            "price": 0.12,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -3241,8 +3299,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Öffentliche Beleuchtung",
       "prices": {
@@ -3258,8 +3316,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Öffentliche Beleuchtung",
       "prices": {
@@ -3274,7 +3332,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -3291,13 +3349,13 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Temporäre Anschlüsse",
       "prices": {
         "base": {
-          "price": 46,
+          "price": 20,
           "priceUnit": "CHF/M"
         },
         "energy": [
@@ -3325,7 +3383,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.1755,
+            "price": 0.164,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3352,7 +3410,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1755,
+            "price": 0.164,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3379,7 +3437,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1755,
+            "price": 0.164,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3403,12 +3461,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1755,
+            "price": 0.164,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.1755,
+          "price": 0.164,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -3419,8 +3477,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Temporäre Anschlüsse",
       "prices": {
@@ -3453,7 +3511,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.1575,
+            "price": 0.154,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3480,7 +3538,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1575,
+            "price": 0.154,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3507,7 +3565,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1575,
+            "price": 0.154,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3531,7 +3589,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1575,
+            "price": 0.154,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -3543,8 +3601,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Temporäre Anschlüsse",
       "prices": {
@@ -3560,8 +3618,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Temporäre Anschlüsse",
       "prices": {
@@ -3576,7 +3634,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -3593,8 +3651,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "grid",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Pauschale",
       "prices": {
@@ -3627,7 +3685,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.142,
+            "price": 0.1385,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3654,7 +3712,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3681,7 +3739,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3705,12 +3763,12 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0945,
+            "price": 0.092,
             "priceUnit": "CHF/kWh"
           }
         ],
         "refundStorage": {
-          "price": 0.115,
+          "price": 0.1125,
           "priceUnit": "CHF/kWh"
         }
       },
@@ -3721,8 +3779,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Pauschale",
       "prices": {
@@ -3755,7 +3813,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.144,
+            "price": 0.1405,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3782,7 +3840,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3809,7 +3867,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3833,7 +3891,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.13,
+            "price": 0.128,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -3845,8 +3903,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "metering",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Pauschale",
       "prices": {
@@ -3862,8 +3920,8 @@
       "tariffName": "Primeo Standard",
       "tariffType": "regional_fees",
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Nur Abgaben an Gemeinwesen, ohne Konzessionsabgabe.",
       "customerType": "Pauschale",
       "prices": {
@@ -3878,7 +3936,7 @@
               {
                 "from": "00:00",
                 "to": "00:00",
-                "price": 0.00025,
+                "price": 0,
                 "priceUnit": "CHF/kWh",
                 "months": [],
                 "weekdays": []
@@ -3895,8 +3953,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Basis",
       "prices": {
@@ -3929,7 +3987,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.174,
+            "price": 0.1605,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3956,7 +4014,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -3983,7 +4041,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4007,7 +4065,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4019,8 +4077,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "E-Mobilität",
       "prices": {
@@ -4053,7 +4111,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.174,
+            "price": 0.1605,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4080,7 +4138,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4107,7 +4165,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4131,7 +4189,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4143,8 +4201,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Unterbrechbare Anwendungen",
       "prices": {
@@ -4177,7 +4235,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.174,
+            "price": 0.1605,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4204,7 +4262,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4231,7 +4289,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4255,7 +4313,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4267,8 +4325,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "KMU",
       "prices": {
@@ -4301,7 +4359,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.16,
+            "price": 0.151,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4328,7 +4386,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4355,7 +4413,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4379,7 +4437,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4391,8 +4449,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie NS",
       "prices": {
@@ -4425,7 +4483,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.16,
+            "price": 0.151,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4452,7 +4510,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4479,7 +4537,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4503,7 +4561,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4515,8 +4573,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Industrie MS",
       "prices": {
@@ -4549,7 +4607,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.16,
+            "price": 0.151,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4576,7 +4634,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4603,7 +4661,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4627,7 +4685,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4639,8 +4697,8 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Öffentliche Beleuchtung",
       "prices": {
@@ -4673,7 +4731,7 @@
             ],
             "from": "06:00",
             "to": "21:00",
-            "price": 0.16,
+            "price": 0.151,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4700,7 +4758,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4727,7 +4785,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4751,7 +4809,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.1475,
+            "price": 0.14,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -4763,134 +4821,10 @@
       "tariffName": "Primeo Grün",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "",
       "customerType": "Temporäre Anschlüsse",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "06:00",
-            "to": "21:00",
-            "price": 0.1875,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "21:00",
-            "to": "23:59",
-            "price": 0.1875,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr"
-            ],
-            "from": "00:00",
-            "to": "06:00",
-            "price": 0.1875,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1875,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      },
-      "id": "electricity-primeo-grun-ne7-0b5393"
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "Primeo Grün",
-      "tariffType": "electricity",
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Pauschale",
       "prices": {
         "base": {
           "price": 0,
@@ -4948,7 +4882,7 @@
             ],
             "from": "21:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.174,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4975,7 +4909,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.16,
+            "price": 0.174,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -4999,7 +4933,131 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.174,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-primeo-grun-ne7-0b5393"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Primeo Grün",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Pauschale",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "06:00",
+            "to": "21:00",
+            "price": 0.1605,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "21:00",
+            "to": "23:59",
+            "price": 0.148,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.148,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -5011,8 +5069,8 @@
       "tariffName": "Primeo Grün (Primeo Aktiv)",
       "tariffType": "electricity",
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "Primeo Aktiv",
       "customerType": "Basis",
       "prices": {
@@ -5047,7 +5105,7 @@
             ],
             "from": "06:00",
             "to": "12:00",
-            "price": 0.174,
+            "price": 0.1605,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -5076,7 +5134,7 @@
             ],
             "from": "17:00",
             "to": "23:00",
-            "price": 0.174,
+            "price": 0.1605,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -5105,7 +5163,7 @@
             ],
             "from": "23:00",
             "to": "23:59",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -5134,7 +5192,7 @@
             ],
             "from": "00:00",
             "to": "06:00",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -5163,13 +5221,48 @@
             ],
             "from": "12:00",
             "to": "17:00",
-            "price": 0.16,
+            "price": 0.148,
             "priceUnit": "CHF/kWh"
           }
         ]
       },
       "id": "electricity-primeo-grun-primeo-aktiv-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Primeo Dynamisch",
+      "tariffType": "electricity",
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Basis",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "dynamic": {
+          "url": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/electricity-primeo-dynamisch-ne7.json",
+          "sourceUrl": "https://tarife.primeo-energie.ch/api/v1/tariffs"
+        }
+      },
+      "id": "electricity-primeo-dynamisch-ne7"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Primeo Standard + Primeo Standard",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-primeo-standard-ne7-42eb6b",
+      "grid": "grid-primeo-standard-ne7-42eb6b",
+      "regionalFees": [
+        "regional-fees-primeo-standard-ne7-c42c14"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }
