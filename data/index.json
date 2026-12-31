@@ -15,7 +15,26 @@
       "2026": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/2026.json",
       "2027": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/2027.json"
     },
-    "days": []
+    "days": [
+      {
+        "tariff": "grid-primeo-dynamisch-ne7",
+        "name": "Primeo Dynamisch",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/grid-primeo-dynamisch-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/primeo-energie/main/data/tariffs/{year}/grid-primeo-dynamisch-ne7/{date}.json"
+      },
+      {
+        "tariff": "electricity-primeo-dynamisch-ne7",
+        "name": "Primeo Dynamisch",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/primeo-energie/tariffs/current/electricity-primeo-dynamisch-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/primeo-energie/main/data/tariffs/{year}/electricity-primeo-dynamisch-ne7/{date}.json"
+      }
+    ]
   },
   "publications": [
     {
@@ -25,15 +44,15 @@
         "grid-primeo-dynamisch-ne7",
         "electricity-primeo-dynamisch-ne7"
       ],
-      "days": 20,
+      "days": 21,
       "window_days": 30,
       "usual_lead_minutes": 385,
       "latest_lead_minutes": 385,
       "last": {
-        "date": "2026-12-31",
-        "published_at": "2026-12-30T17:35:06+01:00",
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T16:44:00+01:00",
         "basis": "utility",
-        "lead_minutes": 385
+        "lead_minutes": 436
       },
       "log": "https://data.strompreise-schweiz.ch/primeo-energie/sources/days/dynamic/publications.json"
     }
